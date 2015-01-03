@@ -22,9 +22,11 @@ These are it's properties:
 
 * `state` - The status of the response, also indicated by the HTTP response code. One of the `function.STATE_*` constants, indicating success or the type of failure
 * `message` - Either the entirety of the response, or information about the data supplied
-* `data` (optional) - An ordered list of data, explained below
-* `write` (optional) - 0/1. 1 indicates that the response changed data and shouldn't be cached, etc (treat the response as you would the response of a POST request)
-* `actions` (optional) - A list of actions that are related to this API call, explained below
+* `data` - An ordered list of data (can be empty), explained below
+* `write` (default 0) - 0/1. 1 indicates that the response changed data and shouldn't be cached, etc (treat the response as you would the response of a POST request)
+* `actions` - A dict of actions that are related to this API call (can be empty), explained below
+* `notification` (optional) - A notification about an action that was just performed
+* `redirected` (optional) - The response's API call (if it differs from the API call originally made by the client)
 
 
 ### States ###
